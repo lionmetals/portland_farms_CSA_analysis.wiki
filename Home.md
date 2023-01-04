@@ -107,7 +107,7 @@
 
 <h2>Summary</h2>
 
-<h3>Winners:</h3>
+<h3>Best Crops:</h3>
 <ul>
 <li>Herbs, Perennial</li>
 <li>Tomatillo</li>
@@ -115,7 +115,7 @@
 <li>Plums, Italian (?)</li>
 </ul>
 
-<h3>Losers:</h3>
+<h3>Worst Crops:</h3>
 <ul>
 <li>Chicories</li>
 <li>Peas</li>
@@ -126,11 +126,6 @@
 
 <h2>Next Steps</h2>
 <ul>
-<li>
-Need to track hours per crop
-Can start with [template](https://docs.google.com/spreadsheets/d/1nrmQkVLD6XlxDE8Roawx3aBbIE2vgDBj3ZCe_x_bX0E/edit#gid=0)
-Look into apps if template not working
-Increase price of crops?
-Look into increasing price of low variability+low sales crops (i.e. cabbage, lettuce, and beans)
-Need to look at relative prices
-
+<li>Need to track hours worked per crop. Will change calculation on profitability</li>
+<li>Look into increasing price of low variability+low sales crops (i.e. cabbage, lettuce, and beans). Need to look at relative prices for this</li>
+</ul>
